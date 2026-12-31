@@ -1,0 +1,1 @@
+Register ScoutColor and ScoutSmooth separately in Fusion. Run ScoutColor in a new design then ScoutSmooth. Battery reference only, centered at (0, -13, 14) mm. No change to printed parts. Check pack, mounting and lead clearances before assembly. The reference LED is cosmetic only.

@@ -1,0 +1,34 @@
+ScoutColor | Manual forward lift, one independent pivot per arm
+Use the new head and BOTH new outer seats. Earlier seats are shorter.
+The upper arms, forearms and hands from ScoutFit can be reused.
+All dimensions in mm. Install before closing the face.
+
+Per side, from outside to inside
+1. M3 x 25 button head screw, ideally smooth over the first 7 mm
+   and threaded for at least the last 7 mm, or use a fully threaded
+   screw for a trial. Length is measured under the head.
+2. 0.5 thick M3 washer, about 7 OD.
+3. Upper arm, 6 thick, 3.4 pivot bore.
+4. 0.5 thick M3 nylon washer for sliding contact.
+5. New ShoulderSeat, flat surface toward arm, thick edge toward rear.
+6. Head side wall, new 3.4 through hole.
+7. InsideWedge, angled surface against wall, thick edge toward face.
+8. M3 nylon-insert locknut on flat surface. Hold with a small wrench.
+   Nominal thread available beyond wedge is 5.5. Confirm the screw
+   engages the locking ring. Keep cables clear. No glue on the pivot.
+
+Print two seats and two wedges with flat faces on the bed. Test the
+screw in the holes. Hand deburr if needed. Snug the locknut to remove
+wobble but allow smooth motion. Tighten gently for more holding friction.
+Check the full sweep slowly. Do not crush the printed shell.
+Nominal arm-to-face side clearance 1 mm. Radial running gap 0.2.
+Hand outline sampled every degree of lift 0 to 90 and pitch -10 to 30
+at the supplied elbow and wrist pose. Minimum height about 35.9 above
+ground, about 9.9 over the 26 high track. Other elbow poses can differ.
+This is a geometry check only. Test actual hardware before use.
+
+For a static preview change LEFT_LIFT and RIGHT_LIFT at the top of
+ScoutColor.py and run again in a new document. Left corresponds to
+negative X. 0 hangs down and 90 points forward. Physical joints are
+manual. There are no powered shoulders, mechanical stops or Fusion
+timeline joints. The SG90 still drives only the spine.
