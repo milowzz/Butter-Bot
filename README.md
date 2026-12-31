@@ -1,6 +1,6 @@
-# Scout
+# Butter Bot
 
-Scout is a 180 mm tracked camera robot prototype built around a Freenove ESP32-S3-WROOM CAM. Two N20 motors drive independent TPU tracks. An SG90 pitches the head and torso together. Both shoulder pivots are manual.
+Butter Bot (Scout) is a 180 mm tracked camera robot prototype built around a Freenove ESP32-S3-WROOM CAM. Two N20 motors drive independent TPU tracks. An SG90 pitches the head and torso together. Both shoulder pivots are manual.
 
 ## Start here
 
