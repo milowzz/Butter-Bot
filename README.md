@@ -2,9 +2,14 @@
 
 Butter Bot (Scout) is a 180 mm tracked camera robot prototype built around a Freenove ESP32-S3-WROOM CAM. Two N20 motors drive independent TPU tracks. An SG90 pitches the head and torso together. Both shoulder pivots are manual.
 
-![Butter Bot](Butter%20Bot.png)
+<img src="Butter%20Bot.png" width="46%" alt="Butter Bot"> <img src="docs/images/scout.png" width="46%" alt="Butter Bot CAD illustration with the recessed eye, wire loops and tracked base">
 
 ## Power architecture
+
+![Revision 06 power paths from the protected 2S pack to the LM2596 and DRV8833](docs/images/power.png)
+
+<details>
+<summary>Compact power flow</summary>
 
 ```mermaid
 flowchart TD
@@ -19,6 +24,8 @@ flowchart TD
     DRV --> LM[Left motor]
     DRV --> RM[Right motor]
 ```
+
+</details>
 
 ## Start here
 
