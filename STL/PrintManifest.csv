@@ -1,0 +1,70 @@
+﻿File,Component,Suggested material,Print quantity,Source
+01_Base/LowerTray.stl,01A Rounded lower tray,PETG,1,N20Tray.stl
+01_Base/SocketLid.stl,01B Socket lid,PETG,1,Base2.stl
+01_Base/UnderLidClamp.stl,01C Under-lid clamp - M3x16,PETG,1,Fusion solid
+01_Base/LidTab_L_Front.stl,01D Bonded lid tab -1 -1,PETG,1,Fusion solid
+01_Base/LidTab_L_Rear.stl,01D Bonded lid tab -1 1,PETG,1,Fusion solid
+01_Base/LidTab_R_Front.stl,01D Bonded lid tab 1 -1,PETG,1,Fusion solid
+01_Base/LidTab_R_Rear.stl,01D Bonded lid tab 1 1,PETG,1,Fusion solid
+02_Spine/PostYoke.stl,02 Lower post and fixed yoke,PETG,1,Fusion solid
+02_Spine/Chest.stl,02B Tapered direct drive chest,PETG,1,Fusion solid
+02_Spine/ServoRetainer.stl,02C Rear servo retainer,PETG,1,Fusion solid
+08_Bearings_and_Spacers/PitchSleeve.stl,02D Pitch sleeve,PETG,1,Fusion solid
+03_Head/HeadClamp.stl,03A Inside head clamp - M3x20,PETG,1,Fusion solid
+07_Electronics_Mounts/SpeakerTray.stl,03E Speaker tray,PETG,1,Fusion solid
+03_Head/LEDAdapter.stl,03D LED adapter,PETG,1,Fusion solid
+07_Electronics_Mounts/DRV8833Holder.stl,DIANN upright holder,PETG,1,Fusion solid
+03_Head/HeadWire.stl,HeadWire.stl,PETG,1,HeadWire.stl
+03_Head/FaceWire.stl,FaceWire.stl,PETG,1,FaceWire.stl
+03_Head/EyeBowl.stl,EyeBowl.stl,PETG,1,EyeBowl.stl
+07_Electronics_Mounts/BuckRail_floor.stl,01E LM2596 rail floor,PETG,1,Fusion solid
+07_Electronics_Mounts/BuckRail_lid.stl,01E LM2596 rail lid,PETG,1,Fusion solid
+07_Electronics_Mounts/CameraSlide_lower.stl,03B Camera slide lower,PETG,1,Fusion solid
+07_Electronics_Mounts/CameraSlide_upper.stl,03B Camera slide upper,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Front6_L_Lower.stl,03C Front6 -18.55 121.2,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Front6_L_Upper.stl,03C Front6 -18.55 155.8,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Rear8_L_Lower.stl,03C Rear8 -18.55 121.2,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Rear8_L_Upper.stl,03C Rear8 -18.55 155.8,PETG,1,Fusion solid
+04_Arms/L_Angled_shoulder_seat.stl,L Angled shoulder seat,PETG,1,Fusion solid
+04_Arms/L_Inside_wedge.stl,L Inside wedge,PETG,1,Fusion solid
+04_Arms/L_Upper_arm.stl,L Upper arm,PETG,1,Fusion solid
+04_Arms/L_Slotted_forearm.stl,L Slotted forearm,PETG,1,Fusion solid
+04_Arms/L_Curved_hand.stl,L Curved hand,PETG,1,Fusion solid
+05_Sprockets/L_Front_10T.stl,L Front 10T,PETG,1,Fusion solid
+05_Sprockets/L_Center_10T.stl,L Center 10T,PETG,1,Fusion solid
+05_Sprockets/L_Drive_10T.stl,L Drive 10T,PETG,1,Fusion solid
+06_TPU_Tracks/L_TPU_window_track.stl,L TPU window track,TPU 95A,1,Fusion solid
+08_Bearings_and_Spacers/L_Upper_bearing_138.5.stl,L Upper bearing 138.5,PETG,1,Fusion solid
+08_Bearings_and_Spacers/L_Upper_bearing_94.stl,L Upper bearing 94,PETG,1,Fusion solid
+08_Bearings_and_Spacers/L_Wrist_bearing.stl,L Wrist bearing,PETG,1,Fusion solid
+08_Bearings_and_Spacers/L_Idler_bearing_-25.6.stl,L Idler bearing -25.6,PETG,1,Fusion solid
+08_Bearings_and_Spacers/L_Idler_bearing_0.stl,L Idler bearing 0,PETG,1,Fusion solid
+08_Bearings_and_Spacers/L_Idler_collar_-25.6.stl,L Idler collar -25.6,PETG,1,Fusion solid
+08_Bearings_and_Spacers/L_Idler_collar_0.stl,L Idler collar 0,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Front6_R_Lower.stl,03C Front6 18.55 121.2,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Front6_R_Upper.stl,03C Front6 18.55 155.8,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Rear8_R_Lower.stl,03C Rear8 18.55 121.2,PETG,1,Fusion solid
+08_Bearings_and_Spacers/Rear8_R_Upper.stl,03C Rear8 18.55 155.8,PETG,1,Fusion solid
+04_Arms/R_Angled_shoulder_seat.stl,R Angled shoulder seat,PETG,1,Fusion solid
+04_Arms/R_Inside_wedge.stl,R Inside wedge,PETG,1,Fusion solid
+04_Arms/R_Upper_arm.stl,R Upper arm,PETG,1,Fusion solid
+04_Arms/R_Slotted_forearm.stl,R Slotted forearm,PETG,1,Fusion solid
+04_Arms/R_Curved_hand.stl,R Curved hand,PETG,1,Fusion solid
+05_Sprockets/R_Front_10T.stl,R Front 10T,PETG,1,Fusion solid
+05_Sprockets/R_Center_10T.stl,R Center 10T,PETG,1,Fusion solid
+05_Sprockets/R_Drive_10T.stl,R Drive 10T,PETG,1,Fusion solid
+06_TPU_Tracks/R_TPU_window_track.stl,R TPU window track,TPU 95A,1,Fusion solid
+08_Bearings_and_Spacers/R_Upper_bearing_138.5.stl,R Upper bearing 138.5,PETG,1,Fusion solid
+08_Bearings_and_Spacers/R_Upper_bearing_94.stl,R Upper bearing 94,PETG,1,Fusion solid
+08_Bearings_and_Spacers/R_Wrist_bearing.stl,R Wrist bearing,PETG,1,Fusion solid
+08_Bearings_and_Spacers/R_Idler_bearing_-25.6.stl,R Idler bearing -25.6,PETG,1,Fusion solid
+08_Bearings_and_Spacers/R_Idler_bearing_0.stl,R Idler bearing 0,PETG,1,Fusion solid
+08_Bearings_and_Spacers/R_Idler_collar_-25.6.stl,R Idler collar -25.6,PETG,1,Fusion solid
+08_Bearings_and_Spacers/R_Idler_collar_0.stl,R Idler collar 0,PETG,1,Fusion solid
+09_Tolerance_Tests/Test_Nut.stl,Optional Test_Nut,PETG,0,Test_Nut.stl
+09_Tolerance_Tests/EdgeTest.stl,Optional EdgeTest,PETG,0,EdgeTest.stl
+09_Tolerance_Tests/Test_2.95.stl,Optional Test_2.95,PETG,0,Test_2.95.stl
+09_Tolerance_Tests/Test_3.125.stl,Optional Test_3.125,PETG,0,Test_3.125.stl
+09_Tolerance_Tests/Test_3.25.stl,Optional Test_3.25,PETG,0,Test_3.25.stl
+09_Tolerance_Tests/Test_3.4.stl,Optional Test_3.4,PETG,0,Test_3.4.stl
+09_Tolerance_Tests/GrilleTemplate.stl,Optional GrilleTemplate,PETG,0,GrilleTemplate.stl
