@@ -1,0 +1,1 @@
+{"autodeskProduct":"Fusion360","type":"script","author":"Butter Bot","description":{"":"Export Rev 14 printable parts and a CSV quantity manifest"},"version":"1.0.0","runOnStartup":false,"supportedOS":"windows|mac"}
