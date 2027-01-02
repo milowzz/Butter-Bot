@@ -4,7 +4,7 @@ Butter Bot is a 180 mm tracked camera robot. Two N20 gearmotors drive independen
 
 **Prototype for fit testing.** Start with the [bill of materials](BOM/Scout_BOM_Rev14.xlsx) and [assembly notes](CAD/ScoutRoute/README.txt). The assembly has not been verified in Fusion or tested under power. Keep Rev 06 printed parts separate from this build.
 
-<img src="docs/Butter Bot.png" width="430" alt="Butter Bot concept with a tapered head, recessed camera and tracked base">
+<img src="Butter%20Bot.png" width="430" alt="Butter Bot concept with a tapered head, recessed camera and tracked base">
 
 ## Run the Fusion assembly
 
