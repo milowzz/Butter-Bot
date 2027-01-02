@@ -1,0 +1,21 @@
+BUTTER BOT   /   14     Rear harness trial     /     mm
+Use flexible stranded 22 AWG for all added wiring. Retain factory cables. Measure insulation before building. Use four across by two high, up to 1.8 mm OD per lead, no sleeve in the throat.
+Rear is +Y. Both guides are on the centreline. No new metal hardware.
+
+1   Base
+Keep the pack, regulator, protection, DRV8833 and motor leads below the lid. Assumes separate 5 V and ground pairs from the regulator for head and servo, with common ground. Four control wires return to the driver. Assumes sleep is handled locally. Extra control or sensing requires recounting. Check regulator capacity, wire current rating and voltage drop under simultaneous loads before powering the assembly.
+
+2   Fixed post
+Thread loose leads before fitting plugs. Pass through the 9.2 x 6.4 clamp and 8.6 x 6 post, then out the rear 8.6 x 7 opening at Z42. Feed upwards through the lower guide at Z49. Check the lid opening aligns before tightening. Ease sharp edges and remove bridge sag. Target a loose bundle within 7.2 x 3.6 including insulation. Test on a short printed section. Do not force tight bends.
+
+3   Moving joint
+Thread upward through the second 10 x 7 guide at local Z88. Bow the span toward the rear, away from the servo and horn. Start with 50 mm between facing guide edges plus all fixed runs and termination allowance. Use temporary marks. Lightly lace on the fixed runs outside the span if needed. No plugs or splices in the loop.
+With servo disengaged, sweep slowly from -10 to +30 degrees. Check for tension at +30, bunching at -10 and rubbing at intermediate angles. Verify the wire maker's minimum bend radius including the entry turns. Adjust slack or move guides if needed. Stop if the cable resists motion. Check servo removal access and inspect after repeated cycles before trimming.
+
+4   Upper branch
+Above the moving guide split off servo power. Run the servo signal from the head alongside the remaining six leads through the 10 x 7.5 rear port at local Z94. Route the three servo leads around the outside of the removable pad to the servo lead, clear of the side pivots. Confirm actual servo lead exit and connector space. Continue the seven head wires via the 10 x 9 passage and the open-front saddle notch. Keep audio, microphone and camera leads inside the head. The coloured top loops are cosmetic.
+
+RearLoop.png shows a constant-length illustrative curve. Guide gap is the straight distance from (Y16,Z50.5) to the rotated (Y16,Z86.5) around (Y0,Z68). Checked at 1 degree intervals. No cable stiffness, collision or print validation. ScoutSmooth moves rigid parts only.
+
+14   Print check
+Replace 01C, 02, 02B and 03A together. The narrowest straight section is 8.6 x 6. At 1.8 OD the 4 by 2 layout allows 0.7 mm each side and 1.2 above and below, before print error. Keep wires flat. The saddle notch overlaps the upright opening by 10 x 7.3 nominal. Test turns with real cable. Two M3 x 16 screws at 16.4 mm centres now engage nuts at Z39. Verify the thin walls at the tongue holes and raised nut pockets in layer preview. Test clamp strength before installing the head. Keep the existing SG90 lead.

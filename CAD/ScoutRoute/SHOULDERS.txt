@@ -1,0 +1,19 @@
+Manual arms and drivetrain / 14
+Test short sleeves before printing the whole set. M3 screws pass through
+the sleeves. The moving parts rotate on smooth printed outer surfaces.
+Counter-tighten two regular nuts against one another while holding the
+first nut to preserve end play. Check after cycling. If a nut cannot fully
+engage, stop and revise the stack. Do not rely on loose single nuts.
+
+Shoulder outside inward: M3 x 25, thin flat washer, upper link with 6.2
+sleeve, thin washer, shoulder seat thick side rearward, head wall,
+inner wedge thick side forward, two nuts. Try 0.4 washers. Check free
+travel from hanging to raised. LEFT_LIFT and RIGHT_LIFT are 0 to 90.
+Elbow: M3 x 25 through forearm and second 6.2 sleeve in upper arm.
+Place a thin washer between links if needed. Check screw head and nuts
+against shell in every pose. Wrist: M3 x 16 through fork and 5.2 sleeve
+in hand. Leave the fork uncompressed. Check track clearance.
+Idler: M3 x 25 from outside through washer, 13.4 sleeve in 13 hub,
+1.3 printed collar, tray wall, two nuts inside. Keep the bolt ends clear
+of the battery and harness. Rear drive wheel mounts directly to motor.
+Check track alignment at low speed. Motor restraints remain open.

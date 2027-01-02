@@ -1,0 +1,13 @@
+SCOUT EXPLODE  /  Fusion Python script
+Extract first. Keep each .py beside its matching .manifest.
+In Fusion open Scripts and Add-Ins (Shift+S), Scripts, + menu, add a script from your device. Choose the ScoutExplode folder (or ScoutExplode.py if the picker asks for a file). Run the triangle next to ScoutExplode with the robot document active.
+For an existing Rev 12 assembly, save a copy first. Use the original component names and positions. For a new assembly use the full package and run ScoutRoute first. Keep its support files together. Rev 14 ScoutRoute installs the screws automatically.
+Commands
+screws    Install hardware in place, or return to assembled positions.
+explode   Separate groups at 100 percent. Use an isometric view.
+60        Show a partial view. Accepts 0 to 150.
+restore   Return to the saved position before explosion. Screws remain installed.
+Run again to change view. Restore before editing, exporting parts or running ScoutSmooth. Use the included updated ScoutSmooth for the automatic guard. Do not run the older animation while exploded.
+The script moves direct-design occurrences in the design workspace. It does not create an Animation storyboard or a drawing. Subassemblies such as the PCB envelopes stay grouped. Extra components you added may stay in place. Use an unmodified Rev 12, 13 or 14.
+27 purchase references only. S01-S27 are named in the Browser. Never print them. The CSV lists upright, arms-down seat positions, axes pointing toward the heads, in mm. Socket recesses and head profiles are simplified, shanks are smooth. No change in hardware quantities. The unidentified SG90 factory spline screw is excluded. Extra nuts and washers are not added. The LM2596 rails still use adhesive.
+These are nominal positions. Verify washer stacks, hex access, engagement and tip clearance before printing or powering. In particular the M2 x 6 cheek screw has little engagement in the reference horn and M3 x 25 idlers approach the converter. Views are for inspection, not a collision or assembly sequence simulation.

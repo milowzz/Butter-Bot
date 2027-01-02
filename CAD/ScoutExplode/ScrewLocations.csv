@@ -1,0 +1,28 @@
+ID,Joint,Size,SeatX_mm,SeatY_mm,SeatZ_mm,NormalX,NormalY,NormalZ,PitchMoving
+S01,Lid,M3 x 12,-25.7,-13,31.4,0,0,1,False
+S02,Face,M3 x 25,-18.55,23,121.2,0,1,0,True
+S03,Lid,M3 x 12,-25.7,13,31.4,0,0,1,False
+S04,Face,M3 x 25,-18.55,23,155.8,0,1,0,True
+S05,Base clamp,M3 x 16,-8.2,0,26.215,0,0,-1,False
+S06,Head clamp,M3 x 20,-10.8,0,117,0,0,1,True
+S07,Retainer,M2 x 8,-15,12,83,0,1,0,True
+S08,Shoulder,M3 x 25,-41,0,138.5,-1,0,0,True
+S09,Elbow,M3 x 25,-51,0,94,-1,0,0,True
+S10,Wrist,M3 x 16,-51,-9.8885,63.5662,-1,0,0,True
+S11,Idler,M3 x 25,-47.1,-25.6,13,-1,0,0,False
+S12,Idler,M3 x 25,-47.1,0,13,-1,0,0,False
+S13,Lid,M3 x 12,25.7,-13,31.4,0,0,1,False
+S14,Face,M3 x 25,18.55,23,121.2,0,1,0,True
+S15,Lid,M3 x 12,25.7,13,31.4,0,0,1,False
+S16,Face,M3 x 25,18.55,23,155.8,0,1,0,True
+S17,Base clamp,M3 x 16,8.2,0,26.215,0,0,-1,False
+S18,Head clamp,M3 x 20,10.8,0,117,0,0,1,True
+S19,Retainer,M2 x 8,15,12,83,0,1,0,True
+S20,Shoulder,M3 x 25,41,0,138.5,1,0,0,True
+S21,Elbow,M3 x 25,51,0,94,1,0,0,True
+S22,Wrist,M3 x 16,51,-9.8885,63.5662,1,0,0,True
+S23,Idler,M3 x 25,47.1,-25.6,13,1,0,0,False
+S24,Idler,M3 x 25,47.1,0,13,1,0,0,False
+S25,Pitch pivot,M3 x 8,-21,0,68,-1,0,0,False
+S26,Horn,M2 x 6,20.5,0,62,1,0,0,False
+S27,Horn,M2 x 6,20.5,0,74,1,0,0,False

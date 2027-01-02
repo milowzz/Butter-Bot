@@ -1,0 +1,18 @@
+Butter Bot 14  /  LM2596 fit trial     All dimensions in mm
+Open ScoutRoute in a fresh Fusion design. ScoutSmooth is optional. REF solids are illustrative keep-out volumes only. The original shell and speaker package are unchanged. The base plan is the Rev 14 plan. This assembly uses the existing lid screws to close the two rails around the converter.
+
+References
+https://tech-ecke.de/elektronik/modul_lm2596_hw-411.htm
+HW-411 CAD listing (STEP, IGES and STL), approximately 44 x 21 x 14. Similar family only.
+https://github.com/stevers16/kiln-controller/blob/003375886abef2ba23b695e7b9018e4fb5af79c5/PCB/3d-models/LM2596.step
+Different outline in the inspected STEP. No external geometry redistributed. Use the physical board as the authority.
+
+1  Inspect before printing
+The design assumes a 43.2 x 21 PCB, 1.6 thick. Total measured envelope 14 deep. Mount upright with components toward the rounded front, solder toward rear. PCB center X0 Y-21.6 Z17.2. Verify 10.85 maximum component projection from front PCB face and 1.55 maximum from back including solder. Keep the outer 1.6 strip clear on both long edges at X -11 to -5 and +5 to +11 relative to board center. Inspect pads, leads and corner stops. The 43.5 stop gap will not accept a 44 board. Do not force it.
+2  Print EdgeTest first
+Print flat, slot upward, in PETG with the same settings as the rails. Test those four contact zones on the unpowered module. Slot 1.90, depth 1.40. If the board is a different thickness, edit pcb_t in ScoutRoute, export 01E again and recheck all clearances. Included STLs remain fixed.
+3  Print two BuckRail pieces flat
+Use either STLs or Fusion 01E. Broad face bonds to shell. Rail center X0 Y-21.6 on both halves. Nominal floor Z5.18 and lid interior Z29.22. Target 21.30 between slot floors, nominal 0.17 adhesive per side. Check actual printed spacing with both halves closed. Dry fit first using a scrap board or nonconductive dummy. Bond rails to clean shells only with compatible thin adhesive. Keep glue off electronics and let cure before insertion.
+4  Install
+Fit front idler hardware first. Drop PCB into lower rail and lower lid vertically, engaging the upper slot. Close lid without forcing. Check end play, axle nuts, lead bends, terminal solder, insulation, adjustment access and heat clearance. Stationary lid tabs start at Y-17.5. Battery at Y-7.6 with 42 x 22 x 12 maximum body leaves only 0.65 to the converter envelope. Do not allow the pack to touch joints or act as a brace. If the leads or a protective barrier cannot clear, revise layout before powering. Fuse, switch and battery retention remain open.
+Checks performed: closed oriented STL edges, Fusion Python syntax, both rail bounding boxes against both shell meshes with 0.10 expansion. No Fusion execution, thermal test, adhesive test or physical verification.

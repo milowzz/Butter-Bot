@@ -1,1 +1,2 @@
-Register ScoutColor and ScoutSmooth separately in Fusion. Run ScoutColor in a new design then ScoutSmooth. Battery reference only, centered at (0, -13, 14) mm. No change to printed parts. Check pack, mounting and lead clearances before assembly. The reference LED is cosmetic only.
+Butter Bot / Revision 14
+Read README.md and BOM/Scout_BOM_Rev14.xlsx first. Register the three CAD script folders separately. Run ScoutRoute, then ScoutExplode or ScoutSmooth. Restore the exploded view before motion or export. Use matching Rev 14 files throughout.

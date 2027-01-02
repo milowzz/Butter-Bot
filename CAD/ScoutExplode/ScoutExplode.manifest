@@ -1,0 +1,1 @@
+{"autodeskProduct": "Fusion360", "type": "script", "author": "Scout", "description": {"": "Scout screws and reversible exploded view for Rev 12 and 13"}, "version": "1.0.0", "runOnStartup": false, "supportedOS": "windows|mac"}

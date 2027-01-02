@@ -1,41 +1,43 @@
-# Butter Bot
+# Butter Bot · Revision 14
 
-Butter Bot (Scout) is a 180 mm tracked camera robot prototype built around a Freenove ESP32-S3-WROOM CAM. Two N20 motors drive independent TPU tracks. An SG90 pitches the head and torso together. Both shoulder pivots are manual.
+Butter Bot is a 180 mm tracked camera robot. Two N20 gearmotors drive independent TPU tracks. An SG90 pitches the upper body and camera head together. The arms pivot manually.
 
-<img src="Butter%20Bot.png" width="46%" alt="Butter Bot"> <img src="docs/images/scout.png" width="46%" alt="Butter Bot CAD illustration with the recessed eye, wire loops and tracked base">
+**Prototype for fit testing.** Start with the [bill of materials](BOM/Scout_BOM_Rev14.xlsx) and [assembly notes](CAD/ScoutRoute/README.txt). The assembly has not been verified in Fusion or tested under power. Keep Rev 06 printed parts separate from this build.
 
-## Power architecture
+<img src="docs/images/scout.png" width="430" alt="Butter Bot concept with a tapered head, recessed camera and tracked base">
 
-![Revision 06 power paths from the protected 2S pack to the LM2596 and DRV8833](docs/images/power.png)
+## Run the Fusion assembly
 
-<details>
-<summary>Compact power flow</summary>
+Download the repository as a ZIP and extract it. In Fusion, open Scripts and Add-Ins with Shift+S. Use the plus menu to add each of the three folders under CAD as a separate script. Keep the supporting meshes and JSON files beside ScoutRoute.py.
 
-```mermaid
-flowchart TD
-    BAT[2S LiPo] --> PROT[Fuse and protection]
-    PROT --> BUCK["LM2596 — 5 V"]
-    PROT --> PTC[Motor branch PTC]
-    BUCK --> ESP[ESP32-S3]
-    BUCK --> SERVO[SG90]
-    BUCK --> AMP[Audio amplifier]
-    PTC --> DRV[DRV8833]
-    ESP -. PWM .-> DRV
-    DRV --> LM[Left motor]
-    DRV --> RM[Right motor]
-```
+| Script | Use |
+| --- | --- |
+| [ScoutRoute](CAD/ScoutRoute) | Run first. Creates a new direct design with 27 named screw references. |
+| [ScoutExplode](CAD/ScoutExplode/START.txt) | Enter explode, a percentage such as 60, or restore. Run restore before editing, exporting or bending. |
+| [ScoutSmooth](CAD/ScoutSmooth) | Enter play or a pitch angle from −10° to +30°. Enter 0 to reset. |
 
-</details>
+The exploded view moves components in the design workspace. It does not check collisions. See [screw locations](CAD/ScoutExplode/ScrewLocations.csv) for nominal seat positions in mm. The factory servo center screw is excluded.
 
-## Start here
+## Build order
 
-1. Review [BOM revision 06](Scout_BOM.xlsx) for mechanical parts, electronics, stock and open decisions.
-2. Register [ScoutColor](ScoutColor) and [ScoutSmooth](ScoutSmooth) as separate scripts in Autodesk Fusion. Run ScoutColor first, then ScoutSmooth in that design. Enter play or an angle from -10 to 30 degrees. Enter 0 to reset.
-3. For a quick schematic preview, download [ScoutPitch.html](ScoutPitch.html) and open it locally.
-4. Check [fits](ScoutColor/FITS.txt), [assembly](ScoutColor/README.txt) and [shoulders](ScoutColor/SHOULDERS.txt) before printing. Bond the separate eye bowl concentrically to the face. The LED adapter is cosmetic.
+1. Check [fits](CAD/ScoutRoute/FITS.txt) and print the nut, shaft and PCB edge samples in [STL](STL). Verify the actual shaft profile and servo horn.
+2. Dry-fit the [base and converter rails](docs/assembly/BASE.txt). Check the front axle ends, solder joints, battery restraint and wiring space before bonding. The modeled clearance to the maximum battery body is only 0.65 mm.
+3. Fit the [arms and idlers](CAD/ScoutRoute/SHOULDERS.txt). Follow the [spine and face instructions](CAD/ScoutRoute/README.txt). Use the BOM for quantities.
+4. Install the [speaker tray](docs/assembly/MOUNT.txt) with Front6 toward the face and Rear8 against the rear shell. Dry-fit the speaker before drilling. The shell mesh has no grille holes.
+5. Thread the [22 AWG harness](Electronics/ROUTING.txt) before fitting connectors. Check the [rear loop](Electronics/RearLoop.png) through the entire pitch range with the drive disengaged.
 
-## Prototype status
+[Base layout](docs/images/Base_Layout.png) · [LM2596 mount](docs/images/Buck_Mount.png) · [Speaker mount](docs/images/Speaker_Mount.png)
 
-The Gens Ace 250 mAh 2S pack is a reference envelope. Validate lead routing, restraint and cell protection. The proposed motor path uses protected pack power to the DRV8833 with PWM. Verify startup behavior, current and heating before battery operation. The 6 V buck-boost remains a fallback. Test the LM2596 under load across the battery range before relying on the 5 V rail.
+## Power and control
 
-Camera GPIOs 7, 15 and 16 conflict with the original audio wiring. Resolve these before connecting the amplifier. The MicroPython tilt example needs a pin assignment and calibration. Full robot firmware and physical validation remain open.
+![Proposed 2S supply, motor and logic branches with wire gauges](docs/images/power.png)
+
+The design assumes a protected 2S supply. Confirm actual protection, cell cutoff, fusing, motor stall current, 6 V motor limits and LM2596 regulation under combined load before battery operation. Verify wire ratings and voltage drop. The 6 V buck-boost remains a fallback.
+
+GPIO 7, 15 and 16 conflict with the camera in the original audio wiring. Resolve all three before connecting the NS4168. The [tilt example](Firmware/tilt.py) needs a free pin and calibration. Full firmware, amplifier and microphone mounts, camera carrier fit, motor restraints and servo load tests remain open.
+
+## Revision history
+
+Revision 14 consolidates the lower-cost fasteners, sleeves, routed spine, Adafruit #3923 tray, converter rails and reversible exploded view from revisions 07–13. Earlier illustrations show design intent. The screw references use smooth shanks. Additional nuts and most washers are omitted from CAD.
+
+[Revision 06 archive](https://github.com/milowzz/Butter-Bot/tree/24490c635c2f6deea664193996ec89faac06dd2f) · [Original ScoutColor script](https://github.com/milowzz/Butter-Bot/tree/24490c635c2f6deea664193996ec89faac06dd2f/ScoutColor)

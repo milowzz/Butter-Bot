@@ -8,12 +8,14 @@ def run(context):
     try:
         design=f.Design.cast(app.activeProduct)
         if not design:
-            ui.messageBox('Open the ScoutColor assembly first.')
+            ui.messageBox('Open the ScoutRoute assembly first.')
             return
         root=design.rootComponent
+        if root.attributes.itemByName('ScoutExplode13','open'):
+            ui.messageBox('Run ScoutExplode and enter restore before bending.');return
         attr=root.attributes.itemByName('Scout','Pitch')
         if not attr:
-            ui.messageBox('Run ScoutColor first, then run ScoutBend in that design.')
+            ui.messageBox('Run ScoutRoute first, then run ScoutSmooth in that design.')
             return
         start=float(attr.value)
         items=[(oc,oc.transform2.asArray()) for oc in root.occurrences if oc.attributes.itemByName('Scout','Moving')]

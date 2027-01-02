@@ -1,0 +1,12 @@
+Dimensions in mm. Total diametral clearances.
+M3 shank in 3.25 printed sleeve = 0.25 sliding. Sleeve OD 5 in moving
+5.4 bore = 0.4 free. Face clearance holes 3.4. Nut pockets 5.8 AF x 2.7.
+A printed nut coupon is included. Verify actual washer thickness.
+Face post nut pockets are enclosed during printing. See README.txt.
+Lid tabs, spine pieces and wheels require exporting from Fusion.
+Use STL or Fusion copies of sleeves and spacers, never both.
+2.95 drive bore assumes round 3 shaft. Verify before printing.
+DRV8833 holder slot 1.85 for nominal 1.6 PCB. Camera reference 34 x 28 x 8.
+SG90 nominal case 24 x 12 x 23. Allowance 1 per side. No load validation.
+Motion preview and CAD are prototype references. Confirm fastener fit,
+adhesive retention, collision clearance and material strength physically.
