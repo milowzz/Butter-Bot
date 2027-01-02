@@ -39,7 +39,9 @@ def plan(components, here=HERE):
             else:
                 obj = comp.bRepBodies.item(0)
         if source:
-            folder = here.parents[1] / 'STL' if optional else here.parent / 'ScoutRoute'
+            folder = here.parents[1] / 'STL' / '09_Tolerance_Tests' if optional else here.parent / 'ScoutRoute'
+            if optional and not folder.is_dir():
+                folder = folder.parent  # Original flat layout
             obj = folder / (source + '.stl')
             if not obj.is_file():
                 issues.append('Missing ' + str(obj))
@@ -93,7 +95,7 @@ def run(context):
         here = HERE
         if not ((here / 'parts.csv').is_file()
                 and (here.parent / 'ScoutRoute' / 'N20Tray.stl').is_file()
-                and (here.parents[1] / 'STL' / 'Test_Nut.stl').is_file()):
+                and (here.parents[1] / 'STL').is_dir()):
             ui.messageBox('ScoutExport needs parts.csv and the original STL inputs.\n'
                           'Choose the extracted Rev 14 project folder containing CAD and STL.')
             source = ui.createFolderDialog()
@@ -103,7 +105,7 @@ def run(context):
             here = Path(source.folder) / 'CAD' / 'ScoutExport'
             if not (here / 'parts.csv').is_file():
                 ui.messageBox('Missing CAD/ScoutExport/parts.csv. Extract the full '
-                              'scout-export-rev14 branch ZIP and select its root folder.')
+                              'Butter Bot repository ZIP and select its root folder.')
                 return
         jobs = plan(components, here)
         picker = ui.createFolderDialog()

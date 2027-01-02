@@ -2,19 +2,20 @@
 
 Butter Bot is a 180 mm tracked camera robot. Two N20 gearmotors drive independent TPU tracks. An SG90 pitches the upper body and camera head together. The arms pivot manually.
 
-**Prototype for fit testing.** Start with the [bill of materials](BOM/Scout_BOM_Rev14.xlsx) and [assembly notes](CAD/ScoutRoute/README.txt). The assembly has not been verified in Fusion or tested under power. Keep Rev 06 printed parts separate from this build.
+**Prototype for fit testing.** Start with the [bill of materials](BOM/Scout_BOM_Rev14.xlsx) and [assembly notes](CAD/ScoutRoute/README.txt). The [print set](STL) includes 62 installed pieces and 7 optional files. Use the [quantity manifest](STL/PrintManifest.csv) to plan prints. Physical fit and powered operation still need testing. Keep Rev 06 printed parts separate from this build.
 
 <img src="Butter%20Bot.png" width="830" alt="Butter Bot concept with a tapered head, recessed camera and tracked base">
 
 ## Run the Fusion assembly
 
-Download the repository as a ZIP and extract it. In Fusion, open Scripts and Add-Ins with Shift+S. Use the plus menu to add each of the three folders under CAD as a separate script. Keep the supporting meshes and JSON files beside ScoutRoute.py.
+Download the repository as a ZIP and extract it. In Fusion, open Scripts and Add-Ins with Shift+S. Use the plus menu to add each of the four folders under CAD as a separate script. Keep the supporting meshes and JSON files beside ScoutRoute.py.
 
 | Script | Use |
 | --- | --- |
 | [ScoutRoute](CAD/ScoutRoute) | Run first. Creates a new direct design with 27 named screw references. |
 | [ScoutExplode](CAD/ScoutExplode/START.txt) | Enter explode, a percentage such as 60, or restore. Run restore before editing, exporting or bending. |
 | [ScoutSmooth](CAD/ScoutSmooth) | Enter play or a pitch angle from −10° to +30°. Enter 0 to reset. |
+| [ScoutExport](CAD/ScoutExport) | Regenerate the STL folders and quantity manifest after restoring the neutral assembly. |
 
 The exploded view moves components in the design workspace. It does not check collisions. See [screw locations](CAD/ScoutExplode/ScrewLocations.csv) for nominal seat positions in mm. The factory servo center screw is excluded.
 
