@@ -90,7 +90,22 @@ def run(context):
         components = {}
         for occ in design.rootComponent.occurrences:
             components.setdefault(occ.component.name, []).append(occ.component)
-        jobs = plan(components)
+        here = HERE
+        if not ((here / 'parts.csv').is_file()
+                and (here.parent / 'ScoutRoute' / 'N20Tray.stl').is_file()
+                and (here.parents[1] / 'STL' / 'Test_Nut.stl').is_file()):
+            ui.messageBox('ScoutExport needs parts.csv and the original STL inputs.\n'
+                          'Choose the extracted Rev 14 project folder containing CAD and STL.')
+            source = ui.createFolderDialog()
+            source.title = 'Choose the project root containing CAD and STL'
+            if source.showDialog() != c.DialogResults.DialogOK:
+                return
+            here = Path(source.folder) / 'CAD' / 'ScoutExport'
+            if not (here / 'parts.csv').is_file():
+                ui.messageBox('Missing CAD/ScoutExport/parts.csv. Extract the full '
+                              'scout-export-rev14 branch ZIP and select its root folder.')
+                return
+        jobs = plan(components, here)
         picker = ui.createFolderDialog()
         picker.title = 'Choose parent folder for a new Butter Bot print set'
         if picker.showDialog() != c.DialogResults.DialogOK:
